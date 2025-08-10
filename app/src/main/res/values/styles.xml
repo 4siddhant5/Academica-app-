@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="GlassCardStyle" parent="Widget.MaterialComponents.CardView">
+        <item name="cardElevation">8dp</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardBackgroundColor">#33FFFFFF</item> <!-- translucent white -->
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">#55FFFFFF</item>
+    </style>
+
+
+
+
+</resources>

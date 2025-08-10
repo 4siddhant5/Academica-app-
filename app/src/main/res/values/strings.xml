@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">AcaDex</string>
+    <string-array name="days_array">
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+        <item>Sunday</item>
+    </string-array>
+
+    <string name="welcome_text">Welcome to Acadex</string>
+    <string name="notes">📒 Notes</string>
+    <string name="reminders">⏰ Reminders</string>
+    <string name="timetable">📅 Timetable</string>
+    <string name="cgpa">📊 CGPA</string>
+    <string name="assignments">📝 Assignments</string>
+    <string name="logout">🔓 Logout</string>
+    <string name="career_tips">Career Tips</string>
+    <string name="focus_timer">Focus Timer</string>
+
+
+</resources>
